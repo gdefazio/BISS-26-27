@@ -17,7 +17,7 @@ La banca dati **Ensembl** viene continuamente aggiornata e quindi è opportuno, 
 **selezionare una versione da consultare e prendere nota della versione del genoma che stiamo consultando.**  
 Cliccando sull’icona corrispondente al genoma umano si accede a una pagina specifica dalla quale è possibile scaricare 
 anche l’intera sequenza in formato FASTA.  
-![home_human]([./Screenshot 2026-12-02 at 10.32.24.png](https://github.com/gdefazio/BISS-26-27/blob/master/Genome_Browser/Screenshot%202026-12-02%20at%2010.32.24.png))
+![home_human](https://github.com/gdefazio/BISS-26-27/blob/master/Genome_Browser/Screenshot%202026-12-02%20at%2010.32.24.png)
 
 Alcuni dati statistici relativi all'attuale versione (release) del genoma sono accessibili al sito seguente: [http://www.ensembl.org/Homo_sapiens/Info/Annotation](http://www.ensembl.org/Homo_sapiens/Info/Annotation)  
 Esamina con attenzione le informazioni contenute in questa pagina:
